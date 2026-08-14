@@ -80,6 +80,7 @@
             >
               Bosh Sahifa
             </a>
+
             <a
               href="#services"
               data-i18n="nav.services"
@@ -87,6 +88,7 @@
             >
               Xizmatlar
             </a>
+
             <a
               href="#project"
               data-i18n="nav.projects"
@@ -94,6 +96,7 @@
             >
               Bizning Ishlarimiz
             </a>
+
             <a
               href="#tariflar"
               data-i18n="nav.tariffs"
@@ -103,6 +106,7 @@
             </a>
           </ul>
 
+          <!-- ДЕСКТОП: язык — без изменений -->
           <div class="relative hidden md:block">
             <button
               id="langBtnDesktop"
@@ -172,13 +176,85 @@
             </div>
           </div>
 
-          <button
-            id="menuToggle"
-            class="md:hidden w-11 h-11 rounded-xl bg-black text-white flex items-center justify-center hover:scale-105 active:scale-95 transition-all cursor-pointer"
-          >
-            <i id="iconMenu" class="fa-solid fa-bars text-lg"></i>
-            <i id="iconClose" class="fa-solid fa-xmark text-lg hidden"></i>
-          </button>
+          <!-- МОБИЛЬНАЯ ГРУППА: язык + бургер рядом -->
+          <div class="md:hidden flex items-center gap-2">
+            <div class="relative">
+              <button
+                id="langBtnMobile"
+                class="h-11 flex items-center gap-2 bg-black/10 hover:bg-black/15 transition-colors px-3 rounded-xl cursor-pointer"
+              >
+                <img
+                  id="langFlagMobile"
+                  src="https://flagcdn.com/w40/uz.png"
+                  alt=""
+                  class="w-6 h-4 object-cover rounded-sm"
+                />
+                <i class="fa-solid fa-chevron-down text-xs"></i>
+              </button>
+
+              <div
+                id="langDropdownMobile"
+                class="hidden absolute right-0 top-full mt-2 w-40 bg-white rounded-xl shadow-xl overflow-hidden z-50"
+              >
+                <button
+                  data-lang="uz"
+                  data-flag="https://flagcdn.com/w40/uz.png"
+                  data-label="O'zbekcha"
+                  class="lang-option w-full flex items-center gap-2 px-4 py-3 hover:bg-gray-100 text-left"
+                >
+                  <img
+                    src="https://flagcdn.com/w40/uz.png"
+                    class="w-6 h-4 object-cover rounded-sm"
+                  />
+                  O'zbekcha
+                </button>
+                <button
+                  data-lang="ru"
+                  data-flag="https://flagcdn.com/w40/ru.png"
+                  data-label="Русский"
+                  class="lang-option w-full flex items-center gap-2 px-4 py-3 hover:bg-gray-100 text-left"
+                >
+                  <img
+                    src="https://flagcdn.com/w40/ru.png"
+                    class="w-6 h-4 object-cover rounded-sm"
+                  />
+                  Русский
+                </button>
+                <button
+                  data-lang="en"
+                  data-flag="https://flagcdn.com/w40/gb.png"
+                  data-label="English"
+                  class="lang-option w-full flex items-center gap-2 px-4 py-3 hover:bg-gray-100 text-left"
+                >
+                  <img
+                    src="https://flagcdn.com/w40/gb.png"
+                    class="w-6 h-4 object-cover rounded-sm"
+                  />
+                  English
+                </button>
+                <button
+                  data-lang="zh"
+                  data-flag="https://flagcdn.com/w40/cn.png"
+                  data-label="中文"
+                  class="lang-option w-full flex items-center gap-2 px-4 py-3 hover:bg-gray-100 text-left"
+                >
+                  <img
+                    src="https://flagcdn.com/w40/cn.png"
+                    class="w-6 h-4 object-cover rounded-sm"
+                  />
+                  中文
+                </button>
+              </div>
+            </div>
+
+            <button
+              id="menuToggle"
+              class="w-11 h-11 rounded-xl bg-black text-white flex items-center justify-center hover:scale-105 active:scale-95 transition-all cursor-pointer"
+            >
+              <i id="iconMenu" class="fa-solid fa-bars text-lg"></i>
+              <i id="iconClose" class="fa-solid fa-xmark text-lg hidden"></i>
+            </button>
+          </div>
         </div>
 
         <div
@@ -187,102 +263,34 @@
         >
           <div class="bg-white rounded-3xl p-4 shadow-xl mb-4">
             <div class="flex flex-col gap-2">
-              <li
+              <a
+                href="#hero"
+                data-i18n="nav.home"
+                class="px-5 py-4 rounded-2xl font-semibold hover:bg-[#F7C107] transition-colors list-none"
+                >Bosh Sahifa</a
+              >
+
+              <a
+                href="#services"
+                data-i18n="nav.services"
+                class="px-5 py-4 rounded-2xl font-semibold hover:bg-[#F7C107] transition-colors list-none"
+                >Xizmatlar</a
+              >
+
+              <a
+                href="#project"
+                data-i18n="nav.projects"
                 class="px-5 py-4 rounded-2xl font-semibold hover:bg-[#F7C107] transition-colors list-none"
               >
-                <a href="#hero" data-i18n="nav.home">Bosh Sahifa</a>
-              </li>
+                Bizning Ishlarimiz
+              </a>
 
-              <li
+              <a
+                href="#tariflar"
+                data-i18n="nav.tariffs"
                 class="px-5 py-4 rounded-2xl font-semibold hover:bg-[#F7C107] transition-colors list-none"
+                >Tariflar</a
               >
-                <a href="#services" data-i18n="nav.services">Xizmatlar</a>
-              </li>
-
-              <li
-                class="px-5 py-4 rounded-2xl font-semibold hover:bg-[#F7C107] transition-colors list-none"
-              >
-                <a href="#project" data-i18n="nav.projects">
-                  Bizning Ishlarimiz
-                </a>
-              </li>
-              <li
-                class="px-5 py-4 rounded-2xl font-semibold hover:bg-[#F7C107] transition-colors list-none"
-              >
-                <a href="#tariflar" data-i18n="nav.tariffs">Tariflar</a>
-              </li>
-            </div>
-
-            <button
-              id="langBtnMobile"
-              class="w-full mt-3 flex items-center justify-between px-5 py-4 rounded-2xl bg-gray-100 hover:bg-gray-200 transition-colors cursor-pointer"
-            >
-              <div class="flex items-center gap-3">
-                <img
-                  id="langFlagMobile"
-                  src="https://flagcdn.com/w40/uz.png"
-                  alt=""
-                  class="w-7 h-5 object-cover rounded-sm"
-                />
-                <span id="langLabelMobile" class="font-semibold"
-                  >O'zbekcha</span
-                >
-              </div>
-              <i class="fa-solid fa-chevron-down"></i>
-            </button>
-
-            <div
-              id="langDropdownMobile"
-              class="hidden mt-2 rounded-2xl bg-gray-50 overflow-hidden"
-            >
-              <button
-                data-lang="uz"
-                data-flag="https://flagcdn.com/w40/uz.png"
-                data-label="O'zbekcha"
-                class="lang-option w-full flex items-center gap-2 px-5 py-3 hover:bg-gray-100 text-left"
-              >
-                <img
-                  src="https://flagcdn.com/w40/uz.png"
-                  class="w-6 h-4 object-cover rounded-sm"
-                />
-                O'zbekcha
-              </button>
-              <button
-                data-lang="ru"
-                data-flag="https://flagcdn.com/w40/ru.png"
-                data-label="Русский"
-                class="lang-option w-full flex items-center gap-2 px-5 py-3 hover:bg-gray-100 text-left"
-              >
-                <img
-                  src="https://flagcdn.com/w40/ru.png"
-                  class="w-6 h-4 object-cover rounded-sm"
-                />
-                Русский
-              </button>
-              <button
-                data-lang="en"
-                data-flag="https://flagcdn.com/w40/gb.png"
-                data-label="English"
-                class="lang-option w-full flex items-center gap-2 px-5 py-3 hover:bg-gray-100 text-left"
-              >
-                <img
-                  src="https://flagcdn.com/w40/gb.png"
-                  class="w-6 h-4 object-cover rounded-sm"
-                />
-                English
-              </button>
-              <button
-                data-lang="zh"
-                data-flag="https://flagcdn.com/w40/cn.png"
-                data-label="中文"
-                class="lang-option w-full flex items-center gap-2 px-5 py-3 hover:bg-gray-100 text-left"
-              >
-                <img
-                  src="https://flagcdn.com/w40/cn.png"
-                  class="w-6 h-4 object-cover rounded-sm"
-                />
-                中文
-              </button>
             </div>
           </div>
         </div>
@@ -317,7 +325,7 @@
             </p>
 
             <div
-              class="flex  items-start gap-4 sm:flex-row sm:items-center sm:gap-6 mt-8 sm:mt-6 flex-wrap"
+              class="flex items-start gap-4 sm:flex-row sm:items-center sm:gap-6 mt-8 sm:mt-6 flex-wrap"
             >
               <div class="flex items-center gap-2">
                 <span
@@ -401,7 +409,7 @@
 
             <a
               href="tel:+998772654355"
-              class="w-fit flex items-center justify-start gap-2.5 sm:gap-3 bg-black text-white font-bold text-sm sm:text-lg px-4  py-3 sm:px-6 sm:py-4 rounded-full mt-6 sm:mt-6 hover:bg-gray-900 transition-colors duration-200"
+              class="w-fit flex items-center justify-start gap-2.5 sm:gap-3 bg-black text-white font-bold text-sm sm:text-lg px-4 py-3 sm:px-6 sm:py-4 rounded-full mt-6 sm:mt-6 hover:bg-gray-900 transition-colors duration-200"
             >
               <svg
                 width="16"
@@ -644,8 +652,8 @@
           <h2
             class="text-xl sm:text-2xl font-bold text-center text-blue-400 tracking-wider uppercase mb-12"
           >
-        Zamonaviy Texnalogiyalar
-        </h2>
+            Zamonaviy Texnalogiyalar
+          </h2>
 
           <div
             class="grid grid-cols-2 sm:grid-cols-4 gap-y-10 gap-x-6 text-center"
